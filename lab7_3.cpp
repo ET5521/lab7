@@ -2,8 +2,11 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+	if(int (x)-1 >= 65 and int (x)-1 <= 90){return x-1;}
+	if(int (x)-1 == 64){return 'Z';}
+	else{return '0';}
 }
+//super neat for no reason and harder to read.
 
 int main(){
 	//Test Case
